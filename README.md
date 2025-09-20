@@ -1,2 +1,6 @@
 # Darchumseduquest
-DarchumsEduQuest A fun Android app to learn coding through a fantasy quest! Solve puzzles in the world of Darchums to master variables, loops, &amp; more. Built with Kotlin in Android Studio, with interactive quizzes &amp; AdMob ads. Perfect for beginners! Features: Story-driven, offline, beginner-friendly. Privacy Policy Get it on Google Play!
+Fun Android app to learn coding via a fantasy quest! Solve puzzles to master variables, loops, & more. Built with Kotlin, AdMob ads. Beginner-friendly, offline.
+Features: Story-driven, quizzes.
+License: MIT
+[Privacy Policy](https://Darchumseduquest.github.io)
+Get it on Google Play!
